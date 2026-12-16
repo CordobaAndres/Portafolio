@@ -28,7 +28,7 @@ const term = document.getElementById('term');
 const lines = [
   ['$ whoami', 'andres'],
   ['$ cat about.txt', 'Estudiante de DAW. Me gusta aprender\ny construir cosas que funcionan.'],
-  ['$ ls skills/', 'html/  css/  java/  sql/  mysql/  linux/  git/'],
+  ['$ ls skills/', 'html/  css/  java/  python/  sql/  oracle/  docker/  linux/  git/'],
   ['$ echo $CURRENT_GOAL', 'Unas prácticas o un puesto junior en desarrollo web.'],
 ];
 let run = 0;

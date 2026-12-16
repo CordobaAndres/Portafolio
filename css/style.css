@@ -6,8 +6,8 @@ body{background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-syst
 a{color:inherit;text-decoration:none}
 .skip{position:absolute;left:-999px;background:var(--a);padding:.5rem 1rem;z-index:99}
 .skip:focus{left:0}
-section,.hero{max-width:1040px;margin:auto;padding:5rem 1.25rem}
-h2{font:700 1.8rem var(--mono);margin-bottom:2rem}
+section,.hero{max-width:1040px;margin:auto;padding:2.5rem 1.25rem}
+h2{font:700 1.8rem var(--mono);margin-bottom:1.25rem}
 h2 b{color:var(--a);font-weight:600}
 h3{font-size:1.05rem}
 .sub{margin:1.5rem 0 .5rem;color:var(--b);font-family:var(--mono)}
@@ -20,7 +20,7 @@ nav a:hover{color:var(--text)}nav b{color:var(--a);font:600 .75rem var(--mono);m
 .tools{display:flex;align-items:center;gap:.8rem}
 #burger{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:6px;font-size:1.2rem;padding:.1rem .5rem;cursor:pointer}
 
-.hero{padding-top:7rem;padding-bottom:0}
+.hero{padding-top:4rem;padding-bottom:0}
 .hero .cta{margin-bottom:0}
 .prompt{font-family:var(--mono);color:var(--b);margin-bottom:1rem}
 .cursor{display:inline-block;width:.6ch;height:1.1em;background:var(--b);vertical-align:-.15em;margin-left:2px;animation:blink 1s steps(2) infinite}
@@ -32,6 +32,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,var(--a),var(--b));-web
 .btn:hover{border-color:var(--a);transform:translateY(-2px)}
 .btn.primary{background:linear-gradient(90deg,var(--a),var(--b));border:0;color:#0b0d14;font-weight:600}
 
+.center{display:flex;justify-content:center;margin-top:1.5rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:1.4rem;display:flex;flex-direction:column;gap:.8rem;transition:.25s}
 .card:hover{border-color:var(--a);transform:translateY(-4px)}
