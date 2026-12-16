@@ -1,13 +1,3 @@
-// Paleta (se recuerda entre visitas)
-const body = document.body;
-const setPalette = p => {
-  body.dataset.palette = p;
-  localStorage.setItem('palette', p);
-  document.querySelectorAll('.palettes button').forEach(b => b.classList.toggle('on', b.dataset.p === p));
-};
-document.querySelectorAll('.palettes button').forEach(b => b.addEventListener('click', () => setPalette(b.dataset.p)));
-setPalette(localStorage.getItem('palette') || 'indigo');
-
 // Menú móvil
 const nav = document.getElementById('nav');
 const burger = document.getElementById('burger');
@@ -38,8 +28,8 @@ const term = document.getElementById('term');
 const lines = [
   ['$ whoami', 'andres'],
   ['$ cat about.txt', 'Estudiante de DAW. Me gusta aprender\ny construir cosas que funcionan.'],
-  ['$ ls skills/', 'html/  css/  javascript/  java/  mysql/  git/'],
-  ['$ echo $CURRENT_GOAL', 'Conseguir mis prácticas FCT y seguir creciendo.'],
+  ['$ ls skills/', 'html/  css/  java/  sql/  mysql/  linux/  git/'],
+  ['$ echo $CURRENT_GOAL', 'Unas prácticas o un puesto junior en desarrollo web.'],
 ];
 let run = 0;
 async function playTerm() {
