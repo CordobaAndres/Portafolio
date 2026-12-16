@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andrés Córdoba · Desarrollador Web Junior</title>
+  <meta name="description" content="Portafolio de Andrés Córdoba, estudiante de DAW y desarrollador web junior.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-palette="indigo">
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="header">
+    <a class="logo" href="#top">&gt;_ ANDRES<span>.DEV</span></a>
+    <nav id="nav" aria-label="Principal">
+      <a href="#proyectos"><b>01</b> Proyectos</a>
+      <a href="#sobre-mi"><b>02</b> Sobre mí</a>
+      <a href="#formacion"><b>03</b> Formación</a>
+      <a href="#habilidades"><b>04</b> Habilidades</a>
+      <a href="#contacto"><b>05</b> Contacto</a>
+    </nav>
+    <div class="tools">
+      <div class="palettes" role="group" aria-label="Paleta de color">
+        <button data-p="indigo" title="Índigo" aria-label="Paleta índigo"></button>
+        <button data-p="violet" title="Violeta" aria-label="Paleta violeta"></button>
+        <button data-p="emerald" title="Esmeralda" aria-label="Paleta esmeralda"></button>
+        <button data-p="amber" title="Ámbar" aria-label="Paleta ámbar"></button>
+      </div>
+      <button id="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <p class="prompt">&gt;_ <span id="typed"></span><i class="cursor"></i></p>
+      <h1>Hola, soy <em>Andrés Córdoba</em></h1>
+      <p class="lead">Desarrollador web junior y estudiante de 2º de DAW. Me gusta construir aplicaciones limpias, desde la base de datos hasta la interfaz.</p>
+      <div class="cta">
+        <a class="btn primary" href="#proyectos">Ver proyectos</a>
+        <a class="btn" href="#contacto">Contactar</a>
+        <a class="btn" href="assets/cv.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+      </div>
+      <ul class="facts">
+        <li>📍 TODO: tu ciudad</li>
+        <li>🗣️ Español nativo · TODO: otros idiomas</li>
+        <li><span class="dot"></span> Disponible para prácticas / FCT</li>
+      </ul>
+    </section>
+
+    <section id="proyectos">
+      <h2><b>01 //</b> Proyectos</h2>
+      <div class="grid">
+        <!-- Duplica este bloque <article> por cada proyecto -->
+        <article class="card">
+          <span class="status done">completado</span>
+          <h3>Nombre del proyecto 1</h3>
+          <p>TODO: describe qué hace y qué reto resolviste.</p>
+          <ul class="tags"><li>Java</li><li>MySQL</li></ul>
+          <div class="links"><a href="https://github.com/AndresCordobaEnlaces" target="_blank" rel="noopener">Código ↗</a></div>
+        </article>
+        <article class="card">
+          <span class="status wip">en desarrollo</span>
+          <h3>Nombre del proyecto 2</h3>
+          <p>TODO: describe qué hace y qué reto resolviste.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="links"><a href="#" target="_blank" rel="noopener">Demo ↗</a><a href="#" target="_blank" rel="noopener">Código ↗</a></div>
+        </article>
+        <article class="card">
+          <span class="status wip">en desarrollo</span>
+          <h3>Este portafolio</h3>
+          <p>Sitio estático sin frameworks, con tema configurable y terminal animado.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="links"><a href="https://github.com/AndresCordobaEnlaces" target="_blank" rel="noopener">Código ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="sobre-mi">
+      <h2><b>02 //</b> Sobre mí</h2>
+      <div class="two">
+        <div>
+          <p>TODO: cuéntate en 3-4 líneas: quién eres, qué estudias, qué te motiva y qué buscas ahora.</p>
+          <h3 class="sub">Cómo trabajo</h3>
+          <ol class="steps">
+            <li>Entiendo el problema antes de escribir código.</li>
+            <li>Construyo en pequeño y itero con control de versiones.</li>
+            <li>Pruebo, documento y dejo el código legible.</li>
+          </ol>
+        </div>
+        <div class="term" aria-label="Terminal simulado">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/portfolio</span></div>
+          <pre id="term"></pre>
+          <button id="replay" class="mini">Reiniciar animación</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacion">
+      <h2><b>03 //</b> Formación</h2>
+      <ul class="log">
+        <li><code>edu</code><div><h3>Desarrollo de Aplicaciones Web (DAW)</h3><p>CPIFP Los Enlaces · en curso</p></div></li>
+        <li><code>edu</code><div><h3>TODO: formación previa</h3><p>TODO: centro · año</p></div></li>
+        <li><code>cert</code><div><h3>TODO: certificación</h3><p>TODO: entidad · año</p></div></li>
+      </ul>
+    </section>
+
+    <section id="habilidades">
+      <h2><b>04 //</b> Habilidades</h2>
+      <div class="skills">
+        <div><h3>Frontend</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+        <div><h3>Backend</h3><ul class="tags"><li>Java</li><li>TODO</li></ul></div>
+        <div><h3>Bases de datos</h3><ul class="tags"><li>MySQL</li><li>SQL</li></ul></div>
+        <div><h3>Herramientas</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>NetBeans</li><li>VS Code</li></ul></div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2><b>05 //</b> Contacto</h2>
+      <p class="lead">¿Hablamos? Estoy abierto a prácticas, FCT y primeras oportunidades junior.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:cordoba.andres.daw@gmail.com">cordoba.andres.daw@gmail.com</a>
+        <a class="btn" href="https://github.com/AndresCordobaEnlaces" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="#" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Hecho a mano con HTML, CSS y JavaScript · sin frameworks, sin cookies ni rastreo.</p>
+    <a href="#top">Volver arriba ↑</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
