@@ -1,1 +1,8 @@
-ProyectosPersonales/
+# IDE y compilados
+.idea/
+.classpath
+.project
+.settings/
+bin/
+*.class
+*.jar
