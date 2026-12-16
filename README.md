@@ -3,7 +3,7 @@
 Portafolio personal hecho con HTML, CSS y JavaScript, sin frameworks ni build.
 
 ## Personalizar
-Busca `TODO` en `index.html` y rellena tus datos. Añade tu CV en `assets/cv.pdf`.
+Busca `TODO` en `index.html` y rellena tus datos. Añade tu CV en `CV/andresCV.pdf`.
 
 ## Publicar en GitHub Pages
 1. Sube el repositorio a GitHub.
